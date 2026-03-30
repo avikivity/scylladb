@@ -763,3 +763,10 @@ both features in the same table, or even the same row.
 
 Per-row TTL cannot be enabled in keyspaces with
 {ref}`strong consistency <consistency-option>`.
+
+## The bson type
+
+ScyllaDB adds a `bson` native type. A `bson` column holds a BSON
+document, as MongoDB stores. See [Working with BSON](types.rst#working-with-bson) for the
+value model and its encoding, which clients need in order to read and
+write `bson` values.
