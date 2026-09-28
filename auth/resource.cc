@@ -14,8 +14,6 @@
 #include <iterator>
 #include <unordered_map>
 
-#include <boost/algorithm/string/split.hpp>
-#include <boost/algorithm/string/classification.hpp>
 
 #include "cql3/functions/aggregate_function.hh"
 #include "cql3/functions/user_function.hh"
@@ -23,6 +21,7 @@
 #include "db/marshal/type_parser.hh"
 #include "utils/log.hh"
 import fmt;
+import boost;
 
 namespace auth {
 

@@ -59,7 +59,6 @@
 #include <seastar/core/loop.hh>
 #include <seastar/core/on_internal_error.hh>
 
-#include <boost/algorithm/string/predicate.hpp>
 
 #include "compaction/compaction_strategy.hh"
 #include "view_info.hh"
@@ -86,6 +85,7 @@
 #include "types/types.hh"
 #include "mutation/async_utils.hh"
 import fmt;
+import boost;
 
 using namespace db;
 using namespace std::chrono_literals;

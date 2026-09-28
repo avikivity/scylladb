@@ -9,8 +9,6 @@
 
 #include <stdexcept>
 
-#include <boost/regex.hpp>
-#include <boost/algorithm/string.hpp>
 
 #include "db/config.hh"
 #include "utils/log.hh"
@@ -28,6 +26,7 @@
 #include "encryption_exceptions.hh"
 #include "key_cache.hh"
 #include "utils/assert.hh"
+import boost;
 
 using namespace std::chrono_literals;
 

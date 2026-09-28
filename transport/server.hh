@@ -21,7 +21,6 @@
 #include <seastar/core/semaphore.hh>
 #include <memory>
 #include <type_traits>
-#include <boost/intrusive/list.hpp>
 #include <seastar/net/tls.hh>
 #include <seastar/core/metrics_registration.hh>
 #include "utils/fragmented_temporary_buffer.hh"
@@ -46,6 +45,7 @@
 #include "utils/estimated_histogram.hh"
 #include "transport/forward.hh"
 #include "service/qos/service_level_controller.hh"
+import boost;
 
 namespace cql3 {
 

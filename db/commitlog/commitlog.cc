@@ -11,7 +11,6 @@
 #include <string>
 #include <sys/stat.h>
 #include <malloc.h>
-#include <boost/regex.hpp>
 #include <filesystem>
 #include <unordered_map>
 #include <unordered_set>
@@ -58,6 +57,7 @@
 #include "utils/labels.hh"
 #include "utils/error_injection.hh"
 import fmt;
+import boost;
 
 static logging::logger clogger("commitlog");
 

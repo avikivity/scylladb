@@ -40,7 +40,6 @@
 #include <algorithm>
 #include <random>
 #include <optional>
-#include <boost/intrusive/list.hpp>
 #include "gms/i_endpoint_state_change_subscriber.hh"
 #include "gms/gossiper.hh"
 #include "repair/row_level.hh"
@@ -79,6 +78,7 @@
 #include "locator/tablets.hh"
 #include "gms/feature_service.hh"
 import fmt;
+import boost;
 
 using namespace std::chrono_literals;
 
