@@ -24,6 +24,7 @@
 
 #include <deque>
 #include <source_location>
+#include "seastarx.hh"
 
 namespace cql3 {
 class query_processor;

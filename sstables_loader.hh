@@ -19,6 +19,7 @@
 #include "db/consistency_level_type.hh"
 #include "locator/tablets.hh"
 #include "service/topology_guard.hh"
+#include "seastarx.hh"
 #include "utils/assert.hh"
 
 using namespace seastar;
