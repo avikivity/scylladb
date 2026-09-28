@@ -16,10 +16,8 @@
 #include <seastar/testing/test_case.hh>
 #include <seastar/testing/thread_test_case.hh>
 #include "schema/schema_builder.hh"
-#include <seastar/util/closeable.hh>
 #include "service/migration_manager.hh"
 
-#include <seastar/core/thread.hh>
 #include "replica/memtable.hh"
 #include "test/lib/cql_test_env.hh"
 #include "test/lib/cql_assertions.hh"

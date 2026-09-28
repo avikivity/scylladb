@@ -12,7 +12,6 @@
 #include "cql3/expr/evaluate.hh"
 #include "cql3/expr/expr-utils.hh"
 
-#include <seastar/core/on_internal_error.hh>
 
 #include <unordered_map>
 #include <algorithm>

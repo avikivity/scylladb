@@ -9,8 +9,6 @@
 #include <cstdlib>
 #include <seastar/testing/test_case.hh>
 #include <seastar/testing/thread_test_case.hh>
-#include <seastar/core/seastar.hh>
-#include <seastar/net/api.hh>
 
 #include "utils/to_string.hh"
 
@@ -21,7 +19,6 @@
 #include "test/lib/exception_utils.hh"
 #include "test/lib/test_utils.hh"
 #include "seastarx.hh"
-#include <seastar/core/when_all.hh>
 import fmt;
 
 const auto sockpath = std::getenv("SASLAUTHD_MUX_PATH");

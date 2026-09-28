@@ -8,10 +8,9 @@
  */
 #pragma once
 
-#include <seastar/core/abort_source.hh>
-#include <seastar/core/sharded.hh>
 
 #include "mutation/mutation.hh"
+#include <set>
 #include "service/raft/group0_fwd.hh"
 
 namespace cql3 {

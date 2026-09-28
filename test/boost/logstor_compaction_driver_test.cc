@@ -10,10 +10,7 @@
 #undef SEASTAR_TESTING_MAIN
 
 #include <boost/test/unit_test.hpp>
-#include <seastar/core/sleep.hh>
-#include <seastar/core/with_timeout.hh>
 #include <seastar/testing/thread_test_case.hh>
-#include <seastar/util/defer.hh>
 
 #include "replica/logstor/compaction.hh"
 #include "replica/logstor/compaction_driver.hh"
