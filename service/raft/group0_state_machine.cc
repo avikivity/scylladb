@@ -40,7 +40,6 @@
 #include "utils/overloaded_functor.hh"
 #include "utils/to_string.hh"
 #include "utils/error_injection.hh"
-#include <optional>
 #include "db/config.hh"
 #include "replica/database.hh"
 #include "replica/tablets.hh"
@@ -48,6 +47,7 @@
 #include "gms/feature_service.hh"
 #include "idl/migration_manager.dist.hh"
 #include "build_mode.hh"
+import std.compat;
 
 namespace service {
 

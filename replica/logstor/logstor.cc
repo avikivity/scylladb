@@ -13,10 +13,10 @@
 #include "replica/logstor/segment_manager.hh"
 #include "replica/logstor/types.hh"
 #include "utils/managed_bytes.hh"
-#include <random>
 
 import xxhash;
 #include "seastarx.hh"
+import std.compat;
 
 namespace replica::logstor {
 

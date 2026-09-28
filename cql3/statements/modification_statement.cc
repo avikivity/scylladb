@@ -20,7 +20,6 @@
 #include "validation.hh"
 #include "db/consistency_level_validations.hh"
 #include "cql3/operation.hh"
-#include <optional>
 #include "transport/messages/result_message.hh"
 #include "data_dictionary/data_dictionary.hh"
 #include "replica/database.hh"
@@ -29,6 +28,7 @@
 #include "cql3/statements/strong_consistency/modification_executor.hh"
 #include "cql3/statements/strong_consistency/statement_helpers.hh"
 #include "cql3/statements/eventual_consistency/modification_executor.hh"
+import std.compat;
 
 bool is_internal_keyspace(std::string_view name);
 

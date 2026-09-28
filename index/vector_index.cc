@@ -22,8 +22,8 @@
 #include "types/concrete_types.hh"
 #include "types/types.hh"
 #include "utils/rjson.hh"
-#include <ranges>
 import boost;
+import std.compat;
 
 namespace secondary_index {
 

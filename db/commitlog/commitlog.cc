@@ -7,16 +7,8 @@
  * SPDX-License-Identifier: (LicenseRef-ScyllaDB-Source-Available-1.1 and Apache-2.0)
  */
 
-#include <stdexcept>
-#include <string>
 #include <sys/stat.h>
 #include <malloc.h>
-#include <filesystem>
-#include <unordered_map>
-#include <unordered_set>
-#include <exception>
-#include <filesystem>
-#include <concepts>
 
 
 
@@ -40,6 +32,7 @@
 #include "utils/error_injection.hh"
 import fmt;
 import boost;
+import std.compat;
 
 static logging::logger clogger("commitlog");
 

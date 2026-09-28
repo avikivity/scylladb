@@ -8,8 +8,6 @@
  * SPDX-License-Identifier: (LicenseRef-ScyllaDB-Source-Available-1.1 and Apache-2.0)
  */
 
-#include <algorithm>
-#include <cctype>
 
 
 #include "types/map.hh"
@@ -31,6 +29,7 @@
 #include "transport/messages/result_message.hh"
 #include "service/raft/raft_group0_client.hh"
 import boost;
+import std.compat;
 
 
 namespace cql3 {

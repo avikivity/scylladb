@@ -9,12 +9,12 @@
 
 #pragma once
 
-#include <string>
 #include "seastarx.hh"
 
 #include "tasks/task_manager.hh"
 #include "db/snapshot_types.hh"
 #include "schema/schema_fwd.hh"
+import std.compat;
 
 namespace db {
 class snapshot_ctl;

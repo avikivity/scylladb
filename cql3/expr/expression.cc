@@ -13,9 +13,6 @@
 #include "cql3/expr/expr-utils.hh"
 
 
-#include <unordered_map>
-#include <algorithm>
-#include <ranges>
 
 #include "cql3/selection/selection.hh"
 #include "cql3/util.hh"
@@ -35,6 +32,7 @@
 #include "cql3/functions/aggregate_fcts.hh"
 #include "cql3/prepare_context.hh"
 import fmt;
+import std.compat;
 
 namespace cql3 {
 namespace expr {

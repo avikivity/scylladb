@@ -8,10 +8,10 @@
 
 #pragma once
 
-#include <unordered_map>
 #include "raft/raft.hh"
 #include "schema/schema_fwd.hh"
 #include "service/strong_consistency/state_machine.hh"
+import std.compat;
 
 namespace db {
 class system_keyspace;

@@ -8,9 +8,6 @@
 
 #pragma once
 
-#include <string_view>
-#include <memory>
-#include <optional>
 
 
 #include "auth/authenticator.hh"
@@ -26,6 +23,7 @@
 #include "utils/serialized_action.hh"
 #include "service/maintenance_mode.hh"
 #include "auth/config.hh"
+import std.compat;
 
 namespace cql3 {
 class query_processor;

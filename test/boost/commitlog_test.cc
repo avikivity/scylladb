@@ -9,14 +9,6 @@
 
 #include <boost/test/unit_test.hpp>
 
-#include <cstdlib>
-#include <sstream>
-#include <regex>
-#include <iostream>
-#include <unordered_map>
-#include <unordered_set>
-#include <set>
-#include <deque>
 
 
 #undef SEASTAR_TESTING_MAIN
@@ -44,6 +36,8 @@
 #include "seastarx.hh"
 #include "locator/abstract_replication_strategy.hh"
 import fmt;
+#include <cstdlib>
+import std.compat;
 
 BOOST_AUTO_TEST_SUITE(commitlog_test)
 

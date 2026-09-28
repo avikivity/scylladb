@@ -10,9 +10,6 @@
 
 #include "auth/resource.hh"
 
-#include <algorithm>
-#include <iterator>
-#include <unordered_map>
 
 
 #include "cql3/functions/aggregate_function.hh"
@@ -22,6 +19,7 @@
 #include "utils/log.hh"
 import fmt;
 import boost;
+import std.compat;
 
 namespace auth {
 

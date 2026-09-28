@@ -9,14 +9,12 @@
 
 #pragma once
 
-#include <chrono>
-#include <functional>
-#include <optional>
 
 
 #include "schema/schema_fwd.hh"
 #include "sstables/open_info.hh"
 #include "compaction_descriptor.hh"
+import std.compat;
 
 class reader_permit;
 

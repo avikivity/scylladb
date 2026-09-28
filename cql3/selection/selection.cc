@@ -18,8 +18,8 @@
 #include "cql3/functions/first_function.hh"
 #include "cql3/functions/aggregate_fcts.hh"
 #include "types/types.hh"
+import std.compat;
 
-#include <ranges>
 
 namespace cql3 {
 

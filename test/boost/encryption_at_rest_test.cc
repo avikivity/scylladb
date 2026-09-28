@@ -8,10 +8,6 @@
 
 #include <boost/test/unit_test.hpp>
 
-#include <cstdint>
-#include <fstream>
-#include <random>
-#include <regex>
 
 
 #include <seastar/testing/test_case.hh>
@@ -57,6 +53,7 @@
 #include "seastarx.hh"
 #include "cql3/query_processor.hh"
 import fmt;
+import std.compat;
 
 using namespace encryption;
 namespace fs = std::filesystem;

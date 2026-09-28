@@ -8,7 +8,6 @@
 
 #include "service/mapreduce_service.hh"
 
-#include <stdexcept>
 
 #include "db/consistency_level.hh"
 #include "dht/sharder.hh"
@@ -41,6 +40,7 @@
 #include "cql3/expr/expr-utils.hh"
 #include "service/topology_state_machine.hh"
 #include "locator/tablets.hh"
+import std.compat;
 
 namespace service {
 

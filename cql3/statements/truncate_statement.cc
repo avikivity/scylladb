@@ -16,9 +16,9 @@
 #include "data_dictionary/data_dictionary.hh"
 #include "cql3/query_processor.hh"
 #include "service/storage_proxy.hh"
-#include <optional>
 #include "validation.hh"
 #include "service/raft/raft_group0_client.hh"
+import std.compat;
 
 namespace cql3 {
 

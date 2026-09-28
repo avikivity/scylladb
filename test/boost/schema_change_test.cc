@@ -8,8 +8,6 @@
 
 
 #include "bytes.hh"
-#include <iostream>
-#include <utility>
 #undef SEASTAR_TESTING_MAIN
 #include <seastar/testing/test_case.hh>
 
@@ -36,6 +34,7 @@
 #include "replica/database.hh"
 #include "cql3/query_processor.hh"
 import fmt;
+import std.compat;
 
 BOOST_AUTO_TEST_SUITE(schema_change_test)
 

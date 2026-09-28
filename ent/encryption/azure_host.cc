@@ -7,7 +7,6 @@
  * SPDX-License-Identifier: LicenseRef-ScyllaDB-Source-Available-1.1
  */
 
-#include <stdexcept>
 
 
 #include "db/config.hh"
@@ -27,6 +26,7 @@
 #include "key_cache.hh"
 #include "utils/assert.hh"
 import boost;
+import std.compat;
 
 using namespace std::chrono_literals;
 

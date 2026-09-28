@@ -11,14 +11,11 @@
 #include "mutation/timestamp.hh"
 #include "utils/UUID.hh"
 
-#include <optional>
-#include <vector>
-#include <deque>
-#include <functional>
 
 
 #include "seastarx.hh"
 #include "raft_commitlog.hh"
+import std.compat;
 
 namespace cql3 {
 

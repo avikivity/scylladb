@@ -8,15 +8,11 @@
 
 #pragma once
 
-#include <cstdint>
-#include <optional>
-#include <span>
-#include <string_view>
-#include <variant>
 
 
 #include "enum_set.hh"
 #include "seastarx.hh"
+import std.compat;
 
 namespace seastar {
 template <typename T> class sharded;

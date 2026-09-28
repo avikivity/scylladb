@@ -1,5 +1,3 @@
-#include <chrono>
-#include <cstdint>
 #undef SEASTAR_TESTING_MAIN
 #include <seastar/testing/test_case.hh>
 
@@ -10,6 +8,7 @@
 #include "service/storage_proxy.hh"
 #include "replica/database.hh"
 #include "cql3/query_processor.hh"
+import std.compat;
 
 BOOST_AUTO_TEST_SUITE(per_partition_rate_limit_test)
 

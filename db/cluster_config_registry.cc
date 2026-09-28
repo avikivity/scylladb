@@ -8,15 +8,6 @@
 
 #include "db/cluster_config_registry.hh"
 
-#include <algorithm>
-#include <array>
-#include <cctype>
-#include <limits>
-#include <string>
-#include <string_view>
-#include <type_traits>
-#include <variant>
-#include <vector>
 
 
 
@@ -27,6 +18,7 @@
 #include "utils/on_internal_error.hh"
 #include "seastarx.hh"
 import fmt;
+import std.compat;
 
 namespace db::cluster_config_registry {
 

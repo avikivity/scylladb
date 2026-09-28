@@ -16,10 +16,9 @@
 #include "cql3/statements/modification_spec.hh"
 #include "cql3/statements/statement_type.hh"
 #include "exceptions/coordinator_result.hh"
+import std.compat;
 
 
-#include <memory>
-#include <optional>
 
 namespace db {
 enum class large_data_violation_type : uint8_t;

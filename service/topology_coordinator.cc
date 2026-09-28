@@ -6,13 +6,8 @@
  * SPDX-License-Identifier: LicenseRef-ScyllaDB-Source-Available-1.1
  */
 
-#include <algorithm>
-#include <cassert>
-#include <chrono>
 
-#include <memory>
 
-#include <variant>
 
 #include "auth/service.hh"
 #include "cdc/cdc_options.hh"
@@ -79,10 +74,10 @@
 
 #include "service/topology_coordinator.hh"
 
-#include <ranges>
 #include "utils/labels.hh"
 #include "utils/assert.hh"
 import fmt;
+import std.compat;
 
 using token = dht::token;
 using inet_address = gms::inet_address;

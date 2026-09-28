@@ -26,8 +26,8 @@
 #include "gms/feature_service.hh"
 #include "replica/database.hh"
 
-#include <stdexcept>
 import boost;
+import std.compat;
 
 bool is_system_keyspace(std::string_view keyspace);
 

@@ -23,8 +23,8 @@
 #include "utils/error_injection.hh"
 #include "utils/result.hh"
 #include "utils/unique_view.hh"
+import std.compat;
 
-#include <ranges>
 
 
 template<typename T = void>

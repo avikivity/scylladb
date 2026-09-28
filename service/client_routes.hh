@@ -10,7 +10,6 @@
 
 
 #include "mutation/mutation.hh"
-#include <set>
 #include "service/raft/group0_fwd.hh"
 
 namespace cql3 {

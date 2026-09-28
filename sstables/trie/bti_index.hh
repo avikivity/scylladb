@@ -8,13 +8,10 @@
 
 #pragma once
 
-#include <functional>
-#include <memory>
-#include <span>
-#include <optional>
 #include "sstables/abstract_index_reader.hh"
 #include "sstables/framed_chunk.hh"
 #include "utils/assert.hh"
+import std.compat;
 
 namespace sstables {
     class file_writer;

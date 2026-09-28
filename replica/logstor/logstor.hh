@@ -7,7 +7,6 @@
  */
 #pragma once
 
-#include <map>
 #include "db/cache_tracker.hh"
 #include "readers/mutation_reader.hh"
 #include "readers/mutation_reader_fwd.hh"
@@ -21,6 +20,7 @@
 #include "mutation/mutation.hh"
 #include "dht/decorated_key.hh"
 #include "utils/serialized_action.hh"
+import std.compat;
 
 class frozen_mutation;
 
