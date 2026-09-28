@@ -19,7 +19,6 @@
 #include <seastar/util/closeable.hh>
 #include "service/migration_manager.hh"
 
-#include <fmt/ranges.h>
 #include <seastar/core/thread.hh>
 #include "replica/memtable.hh"
 #include "test/lib/cql_test_env.hh"
@@ -43,6 +42,7 @@
 #include "db/extensions.hh"
 #include "db/config.hh"
 #include "service/storage_service.hh"
+import fmt;
 
 BOOST_AUTO_TEST_SUITE(memtable_test)
 

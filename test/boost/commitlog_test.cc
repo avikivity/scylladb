@@ -18,7 +18,6 @@
 #include <set>
 #include <deque>
 
-#include <fmt/ranges.h>
 
 #undef SEASTAR_TESTING_MAIN
 #include <seastar/testing/test_case.hh>
@@ -55,6 +54,7 @@
 #include "idl/commitlog.dist.impl.hh"
 #include "seastarx.hh"
 #include "locator/abstract_replication_strategy.hh"
+import fmt;
 
 BOOST_AUTO_TEST_SUITE(commitlog_test)
 

@@ -7,7 +7,6 @@
  */
 
 #include <exception>
-#include <fmt/ranges.h>
 #include <seastar/util/defer.hh>
 #include "dht/auto_refreshing_sharder.hh"
 #include "db/view/view_building_worker.hh"
@@ -79,6 +78,7 @@
 #include "utils/error_injection.hh"
 #include "locator/tablets.hh"
 #include "gms/feature_service.hh"
+import fmt;
 
 using namespace std::chrono_literals;
 

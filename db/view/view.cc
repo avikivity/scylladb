@@ -20,7 +20,6 @@
 #include <vector>
 #include <algorithm>
 
-#include <fmt/ranges.h>
 
 #include <seastar/core/future-util.hh>
 #include <seastar/core/coroutine.hh>
@@ -94,6 +93,7 @@
 #include "cql3/query_processor.hh"
 #include "cql3/selection/selection.hh"
 #include "service/query_state.hh"
+import fmt;
 
 using namespace std::chrono_literals;
 

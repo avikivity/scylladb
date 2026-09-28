@@ -29,7 +29,6 @@
 #include <seastar/testing/test_fixture.hh>
 #include <seastar/testing/thread_test_case.hh>
 
-#include <fmt/ranges.h>
 
 #include "ent/encryption/azure_host.hh"
 #include "ent/encryption/encryption.hh"
@@ -68,6 +67,7 @@
 #include "service/client_state.hh"
 #include "seastarx.hh"
 #include "cql3/query_processor.hh"
+import fmt;
 
 using namespace encryption;
 namespace fs = std::filesystem;

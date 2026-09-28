@@ -11,7 +11,6 @@
 #include "auth/resource.hh"
 
 #include <algorithm>
-#include <fmt/core.h>
 #include <iterator>
 #include <unordered_map>
 
@@ -23,6 +22,7 @@
 #include "cql3/util.hh"
 #include "db/marshal/type_parser.hh"
 #include "utils/log.hh"
+import fmt;
 
 namespace auth {
 

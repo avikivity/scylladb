@@ -12,7 +12,6 @@
 #include <seastar/core/abort_source.hh>
 #include <seastar/core/loop.hh>
 
-#include <fmt/ranges.h>
 #include "db/config.hh"
 #include "locator/tablets.hh"
 #include "replica/tablets.hh"
@@ -27,6 +26,7 @@
 #include "test/lib/sstable_utils.hh"
 #include "readers/from_mutations.hh"
 #include "service/storage_service.hh"
+import fmt;
 
 BOOST_AUTO_TEST_SUITE(sstable_set_test)
 

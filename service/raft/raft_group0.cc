@@ -7,7 +7,6 @@
  */
 #include <iterator>
 #include <source_location>
-#include <fmt/ranges.h>
 
 #include "mutation/async_utils.hh"
 #include "raft/raft.hh"
@@ -49,6 +48,7 @@
 
 #include "idl/group0.dist.hh"
 #include "idl/migration_manager.dist.hh"
+import fmt;
 
 // Used to implement 'wait for any task to finish'.
 //
