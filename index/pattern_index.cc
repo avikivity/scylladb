@@ -7,6 +7,7 @@
  */
 
 #include "cql3/statements/index_target.hh"
+#include "cql3/statements/index_prop_defs.hh"
 #include "cql3/util.hh"
 #include "exceptions/exceptions.hh"
 #include "schema/schema.hh"

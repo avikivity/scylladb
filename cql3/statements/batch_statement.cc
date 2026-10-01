@@ -8,6 +8,7 @@
  */
 
 #include "batch_statement.hh"
+#include "service/raft/raft_group0_client.hh"
 #include "cql3/statements/modification_statement.hh"
 #include "cql3/util.hh"
 #include "raw/batch_statement.hh"

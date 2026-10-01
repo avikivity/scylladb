@@ -9,6 +9,7 @@
  */
 
 #include "utils/assert.hh"
+#include "service/raft/raft_group0_client.hh"
 #include "cql3/cql_statement.hh"
 #include "cql3/statements/modification_statement.hh"
 #include "cql3/statements/raw/modification_statement.hh"
@@ -18,6 +19,7 @@
 #include "cql3/util.hh"
 #include "validation.hh"
 #include "db/consistency_level_validations.hh"
+#include "cql3/operation.hh"
 #include <optional>
 #include <seastar/core/shared_ptr.hh>
 #include "transport/messages/result_message.hh"

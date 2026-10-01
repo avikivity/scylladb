@@ -8,6 +8,7 @@
 
 
 #include "cdc/cdc_options.hh"
+#include "cql3/statements/index_prop_defs.hh"
 #include "cdc/log.hh"
 #include "cql3/statements/index_target.hh"
 #include "cql3/util.hh"
@@ -386,7 +387,7 @@ bool vector_index::is_local(const sstring& target_string) {
 }
 
 bool vector_index::is_vector_index_on_column(const index_metadata& im, const sstring& target_name) {
-    auto target_it = im.options().find(cql3_parser::index_target::target_option_name);
+    auto target_it = im.options().find(cql3::statements::index_target::target_option_name);
     return target_it != im.options().end() && secondary_index_manager::is_custom_index<vector_index>(im)
             && get_target_column(target_it->second) == target_name;
 }
