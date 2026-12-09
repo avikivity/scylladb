@@ -15,7 +15,7 @@ from test.nodetool.utils import check_nodetool_fails_with
 def format_compacted_at(compacted_at: int):
     compacted_at_time = compacted_at / 1000
     milliseconds = compacted_at % 1000
-    return "{:%FT%T}.{}".format(
+    return "{:%FT%T}.{:03d}".format(
             datetime.datetime.fromtimestamp(compacted_at_time),
             milliseconds)
 
@@ -334,6 +334,39 @@ def test_yaml(nodetool):
         res = nodetool(*cmd, expected_requests=[EXPECTED_REQUEST])
 
         assert yaml.load(res.stdout, Loader=yaml.Loader) == expected_res
+
+
+def test_milliseconds_zero_padded(nodetool):
+    """Check that started_at and compacted_at are printed with the milliseconds
+    zero-padded to 3 digits, as Cassandra does. Without the padding, 12.091 was
+    printed as 12.91, so a compaction appeared to end (12.136) before it started.
+    Reproduces SCYLLADB-7068.
+    """
+    entry = {
+        "id": "edde9300-5e9c-11ee-a8f6-7d85dcfeb8f4",
+        "shard_id": 0,
+        "cf": "peers",
+        "ks": "system",
+        "compaction_type": "Split",
+        "started_at": 1695973259091,
+        "compacted_at": 1695973259136,
+        "bytes_in": 11714,
+        "bytes_out": 11808,
+        "total_tombstone_purge_attempt": 0,
+        "total_tombstone_purge_failure_due_to_overlapping_with_memtable": 0,
+        "total_tombstone_purge_failure_due_to_overlapping_with_uncompacting_sstable": 0,
+    }
+    request = expected_request("GET", "/compaction_manager/compaction_history", response=[entry])
+
+    res = nodetool("compactionhistory", "--format", "json", expected_requests=[request])
+    row = json.loads(res.stdout)["CompactionHistory"][0]
+    assert row["started_at"].endswith(".091")
+    assert row["compacted_at"].endswith(".136")
+    assert row["started_at"] == format_compacted_at(1695973259091)
+    assert row["compacted_at"] == format_compacted_at(1695973259136)
+
+    res = nodetool("compactionhistory", expected_requests=[request])
+    assert format_compacted_at(1695973259091) in res.stdout
 
 
 def format_log_at(timestamp: int):

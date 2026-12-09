@@ -758,7 +758,7 @@ void compact_operation(scylla_rest_client& client, const bpo::variables_map& vm)
 std::string format_compacted_at(int64_t compacted_at) {
     const auto compacted_at_time = std::time_t(compacted_at / 1000);
     const auto milliseconds = compacted_at % 1000;
-    return fmt::format("{:%FT%T}.{}", localtime(compacted_at_time), milliseconds);
+    return fmt::format("{:%FT%T}.{:03d}", localtime(compacted_at_time), milliseconds);
 }
 
 template<typename Writer, typename Entry>
