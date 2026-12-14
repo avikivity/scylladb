@@ -217,6 +217,9 @@ public:
     gms::feature tablet_restore_repair { *this, "TABLET_RESTORE_REPAIR"sv };
     // Gates the clear_snapshot_directory RPC verb of the cluster clearsnapshot.
     gms::feature cluster_clear_snapshot { *this, "CLUSTER_CLEAR_SNAPSHOT"sv };
+    // Gates putting the bson type into the schema (CREATE and ALTER of tables and types): a node without the
+    // feature cannot parse the type's name when it reads the schema tables.
+    gms::feature bson_type { *this, "BSON_TYPE"sv };
 
     // Features created at run time rather than declared above: one per cluster config
     // option, from the registry at construction, plus any a test adds. Node-based, so a
